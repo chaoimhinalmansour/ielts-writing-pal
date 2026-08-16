@@ -1,0 +1,4 @@
+interface:
+  display_name: "IELTS Writing Task 2 Coach"
+  short_description: "通过严密分阶段工作流训练雅思大作文逻辑、评分与成文能力"
+  default_prompt: "Use $ielts-writing-task-2-coach to guide me through IELTS Writing Task 2 from a Chinese logic chain to a band-8 model essay."
